@@ -77,7 +77,7 @@
     "@deepseek-ai/dsh-user-approval": "0.1.5-rc.2",
     "@types/node": "^22.20.0",
     "typescript": "5.9.3",
-    "vitest": "^4.1.8"
+    "vitest": "^4.1.11"
   },
   "upstream": {
     "repository": "https://github.com/Wanbinyu/dsh-plugin-git-inspect",
